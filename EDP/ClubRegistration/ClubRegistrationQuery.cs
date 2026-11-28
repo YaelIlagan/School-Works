@@ -25,8 +25,8 @@ namespace ClubRegistration
 
         public ClubRegistrationQuery()
         {
-            connectionString = @"Server=DESKTOP-FPAUSCD\SQLEXPRESS;Database=ClubDB;Trusted_Connection=True;TrustServerCertificate=True;"; 
-            //connectionString = ""; //connection string for school server
+            //connectionString = @"Server=DESKTOP-FPAUSCD\SQLEXPRESS;Database=ClubDB;Trusted_Connection=True;TrustServerCertificate=True;"; 
+            connectionString = "Server=ANNEX-PC00;Database=IlaganClubDB;User ID=Ilagan.412279;Password=123456;TrustServerCertificate=True;"; 
             sqlConnect = new SqlConnection(connectionString);
             dataTable = new DataTable();
             bindingSource = new BindingSource();

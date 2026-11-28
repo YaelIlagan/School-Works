@@ -77,7 +77,7 @@
             // 
             cbProgram.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
             cbProgram.FormattingEnabled = true;
-            cbProgram.Items.AddRange(new object[] { "\"BS Information Technology\",", "\"BS Computer Science\"," });
+            cbProgram.Items.AddRange(new object[] { "\"BS Information Technology\",", "\"BS Computer Science\",", "\"BS Hospitality Management\",", "\"BS Business Administration\"" });
             cbProgram.Location = new Point(251, 29);
             cbProgram.Name = "cbProgram";
             cbProgram.Size = new Size(261, 29);
@@ -103,6 +103,7 @@
             dtgClubMembers.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dtgClubMembers.Location = new Point(6, 37);
             dtgClubMembers.Name = "dtgClubMembers";
+            dtgClubMembers.ReadOnly = true;
             dtgClubMembers.Size = new Size(613, 196);
             dtgClubMembers.TabIndex = 4;
             // 
